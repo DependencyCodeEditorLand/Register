@@ -32,17 +32,17 @@
     "./lib/node.js": "./lib/browser.js"
   },
   "peerDependencies": {
-    "@swc/core": "^1.15.43"
+    "@swc/core": "^1.16.1"
   },
   "devDependencies": {
-    "@swc/core": "^1.15.47",
+    "@swc/core": "^1.16.1",
     "@types/lodash": "^4.17.25",
     "@types/lodash.clonedeep": "^4.5.9",
     "@types/lodash.escaperegexp": "^4.1.9",
-    "@types/node": "^26.1.2",
+    "@types/node": "^26.4.1",
     "@types/source-map-support": "^0.5.10",
     "browserify": "^17.0.1",
-    "jest": "^30.4.2",
+    "jest": "^30.5.1",
     "typescript": "^7.0.2"
   },
   "dependencies": {
